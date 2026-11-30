@@ -331,6 +331,54 @@
           "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort"
         ]
       ]
+    },
+    {
+      "id": "babylon",
+      "name": "巴比伦",
+      "icon": "▥",
+      "lat": 32.542,
+      "lng": 44.421,
+      "year": "公元前6世纪的流亡背景",
+      "region": "covenant",
+      "focus": "失去土地之后，应许是否失效？",
+      "setting": "底格里斯—幼发拉底河流域的王城，以帝国秩序、宫殿和神庙彰显权力。遗址与今天巴格达所在城市不同。",
+      "cause": "耶29向被掳者宣告在异地求城平安；结36把归回盼望推进到新心与神的灵。失去圣殿暴露人的悖逆，也使人重新追问神的信实。",
+      "result": "基督以新约之血成全救赎；圣灵聚集各族作神居所。历史上的归回与在基督里的终极成全有推进关系，不能把每个旧约地名直接变成今日国家政策。",
+      "memory": "流亡显明罪 → 应许仍信实 → 新心与新约",
+      "refs": [
+        [
+          "UNESCO：巴比伦遗址",
+          "https://whc.unesco.org/en/list/278/"
+        ],
+        [
+          "CCI：教会的发展过程",
+          "https://ccifellowship.org/books/flame-of-truth/1"
+        ]
+      ]
+    },
+    {
+      "id": "ephesus",
+      "name": "以弗所",
+      "icon": "⚓",
+      "lat": 37.94,
+      "lng": 27.341,
+      "year": "公元1世纪",
+      "region": "covenant",
+      "focus": "福音怎样触动城市的生活秩序？",
+      "setting": "罗马亚细亚的港口城市，亚底米崇拜、工匠生计与城市荣誉彼此联系。海岸变迁使古港位置与今天海岸不同。",
+      "cause": "徒19表明福音不仅改变私人观念，也触动敬拜与经济利益。弗2:11–22从基督的和平解释外邦人与犹太人怎样同属神家。",
+      "result": "教会是基督所建造的群体。比利时信条27–29把这归属落实到圣道、圣礼与纪律，不能用宏伟建筑或文化影响力代替教会标记。",
+      "memory": "港口与神庙 → 福音冲击 → 同属一个家",
+      "refs": [
+        [
+          "UNESCO：以弗所古港",
+          "https://whc.unesco.org/en/list/1018/"
+        ],
+        [
+          "CCI：比利时信条入口",
+          "https://ccifellowship.org/index.php/books/book-of-praise/confessions/the-belgic-confession"
+        ]
+      ]
     }
   ],
   "cultures": [

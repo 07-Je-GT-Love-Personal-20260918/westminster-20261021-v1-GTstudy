@@ -7,3 +7,5 @@
 - 历史文化注释为原创学习辅助，城市叙事逐条附来源。示意图与现代地图分层，避免以今天的国界解释古代政治实体。
 
 新增在线来源：[Esri 地形图](https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer)、[Esri 影像](https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer)、[NASA EOSDIS GIBS](https://nasa-gibs.github.io/gibs-api-docs/access-basics/)（Blue Marble）。按需请求，不批量下载；各图层在界面显示署名。
+
+经文在线阅读使用 [Bible.com 版本2625：和合本2010神版](https://www.bible.com/versions/2625)，译本版权属于香港圣经公会。只嵌入来源阅读页，不抓取、缓存或分发经文数据库；外部站点资源、推荐和政策由原站负责。

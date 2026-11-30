@@ -1,18 +1,18 @@
 # 圣约与荣耀 · 威斯敏斯特三大准则学习图谱
 
-**主题：Westminster and Continental Reformed · 2026-11-14 · v1.2.0 · GTstudy**
+**主题：Westminster and Continental Reformed · 2026-11-30 · v1.3.0 · GTstudy**
 
 创建于 2026-10-21，首版发布于 2026-10-22，历史地图与阅读优化版发布于 2026-10-23（Asia/Taipei）。仓库日期保留项目启动日；原有域名继续使用，页面与版本标记显示最新版本。
 
-新版以 2026-11-14 为版本日期，2026-11-16 完成发布。
+当前版于 2026-11-30 更新；v1.2 的版本日期为 2026-11-14，于 2026-11-16 发布。
 
 ## 三个公开阅读地址
 
 | 平台 | 地址 |
 |---|---|
 | GitHub Pages | https://07-je-gt-love-personal-20260918.github.io/westminster-20261021-v1-GTstudy/ |
-| Surge | https://westminster-20261114-v1-2-gtstudy.surge.sh |
-| Vercel | https://westminster-20261114-v1-2-gtstudy.vercel.app |
+| Surge | https://westminster-20261130-v1-3-gtstudy.surge.sh |
+| Vercel | https://westminster-20261130-v1-3-gtstudy.vercel.app |
 
 v1.1版本命名入口：Surge `https://westminster-20261023-v1-1-gtstudy.surge.sh`。现有地址继续兼容，恢复源码以Git标签为准。
 
@@ -83,3 +83,11 @@ python build.py
 
 
 恢复：旧版标签 `v1.1.0-20261023`，新版标签 `v1.2.0-20261114`。两个版本均以对应 GitHub Release 保留独立离线包。
+
+## v1.3 · 2026-11-30
+
+经文引用以《和合本修订版2010》神版的 Bible.com 2625 阅读页按需嵌入；本站不缓存或重新分发该译本全文。再次点击同一引用、关闭键或 Esc 可收起；章、节、跨章范围拆分导航。HTTP本机预览与单文件直接打开保留指定版本的外部入口，正式 HTTPS 网站内可读。第三方连接或嵌入政策变化可能影响显示。
+
+新增圣约五站、六个核心教义节点、巴比伦与以弗所城市背景（17城、5张本地专题地图）；增加静读模式，离屏或后台停止故事线。三项联合信条仍为原创导读与官方链接，未完成CCI全文逐字核验，未宣称全站吸收。旧版标签及发布包继续保留；恢复以版本标签为准。
+
+当前恢复标签：`v1.3.0-20261130`；前一版 `v1.2.0-20261114` 与更早版本继续保留。

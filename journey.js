@@ -1,0 +1,12 @@
+(()=>{'use strict';const root=document.querySelector('#covenant-lab');if(!root)return;
+const all=[...root.querySelectorAll('.journey-all-text article')],tabs=[...root.querySelectorAll('[data-journey]')],panel=root.querySelector('#journeyPanel');let current=0,timer=null,visible=false;
+function show(i){current=(i+5)%5;tabs.forEach((t,n)=>{t.setAttribute('aria-selected',String(n===current));t.tabIndex=n===current?0:-1});root.querySelectorAll('.river-points circle').forEach((p,n)=>p.classList.toggle('current',n<=current));panel.innerHTML=all[current].innerHTML;panel.querySelectorAll('[id],[data-note-block]').forEach(el=>{el.removeAttribute('id');el.removeAttribute('data-note-block')});panel.setAttribute('aria-labelledby','journey-tab-'+current)}
+function stop(){clearInterval(timer);timer=null;root.classList.remove('playing');root.querySelector('#journeyPlay').textContent='▷ 播放故事线';root.querySelector('#journeyPlay').setAttribute('aria-pressed','false')}
+tabs.forEach((b,i)=>{b.id='journey-tab-'+i;b.onclick=()=>{stop();show(i)};b.onkeydown=e=>{let n;if(e.key==='ArrowRight')n=(i+1)%5;else if(e.key==='ArrowLeft')n=(i+4)%5;else if(e.key==='Home')n=0;else if(e.key==='End')n=4;else return;e.preventDefault();stop();show(n);tabs[n].focus()}});
+root.querySelector('#journeyPrev').onclick=()=>{stop();show(current-1)};root.querySelector('#journeyNext').onclick=()=>{stop();show(current+1)};
+root.querySelector('#journeyPlay').onclick=()=>{if(timer){stop();return}root.classList.add('playing');root.querySelector('#journeyPlay').textContent='Ⅱ 暂停';root.querySelector('#journeyPlay').setAttribute('aria-pressed','true');timer=setInterval(()=>{if(!visible||document.hidden){stop();return}show(current+1);if(current===4)stop()},7000)};
+new IntersectionObserver(es=>{visible=es[0].isIntersecting;if(!visible)stop();root.classList.toggle('journey-visible',visible)}).observe(root);
+const motion=root.querySelector('#motionMode');let quiet=false;try{quiet=localStorage.getItem('gt-quiet')==='true'}catch{}
+function quietMode(){document.body.classList.toggle('quiet-reading',quiet);motion.setAttribute('aria-pressed',String(quiet));motion.textContent=quiet?'◉ 恢复微动效':'◌ 静读模式';if(quiet)stop()}quietMode();motion.onclick=()=>{quiet=!quiet;try{localStorage.setItem('gt-quiet',String(quiet))}catch{}quietMode()};
+document.addEventListener('visibilitychange',()=>{if(document.hidden){stop();document.querySelectorAll('video').forEach(v=>v.pause())}});show(0);
+})();

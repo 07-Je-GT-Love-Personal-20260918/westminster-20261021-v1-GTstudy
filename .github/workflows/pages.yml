@@ -22,6 +22,9 @@ jobs:
       - run: node --check app.js
       - run: node --check atlas.js
       - run: node --check reader.js
+      - run: node --check journey.js
+      - run: node --check scripture.js
+      - run: node verify_scripture.cjs
       - run: node --check data.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

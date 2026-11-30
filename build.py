@@ -14,22 +14,22 @@ script='window.STUDY_DATA='+json.dumps(d,ensure_ascii=False)+';\nwindow.READING_
 out=p/'public';out.mkdir(exist_ok=True)
 for stale in [out/'CNAME',*out.glob('_qa*')]:
     if stale.is_file():stale.unlink()
-for name in ['index.html','style.css','reader.css','app.js','atlas.js','reader.js','data.js']:
+for name in ['index.html','style.css','reader.css','app.js','atlas.js','reader.js','journey.js','scripture.js','data.js']:
     (out/name).write_text((p/name).read_text(encoding='utf-8'),encoding='utf-8',newline='\n')
-html=(p/'index.html').read_text(encoding='utf-8').replace('<!--ATLAS-->',render_atlas()).replace('<!--CREED_LAB-->',(p/'creed-lab.html').read_text(encoding='utf-8-sig').strip())
+html=(p/'index.html').read_text(encoding='utf-8').replace('<!--ATLAS-->',render_atlas()).replace('<!--COVENANT_LAB-->',(p/'covenant-lab.html').read_text(encoding='utf-8-sig').strip()).replace('<!--CREED_LAB-->',(p/'creed-lab.html').read_text(encoding='utf-8-sig').strip())
 (out/'index.html').write_text(html,encoding='utf-8',newline='\n')
 for name in ['style.css','reader.css']:
-    html=html.replace(f'<link rel="stylesheet" href="{name}?v=20261114-v12">','<style>'+(p/name).read_text(encoding='utf-8')+'</style>')
-for name,body in [('data.js',script),('app.js',(p/'app.js').read_text(encoding='utf-8')),('atlas.js',(p/'atlas.js').read_text(encoding='utf-8')),('reader.js',(p/'reader.js').read_text(encoding='utf-8'))]:
-    html=html.replace(f'<script src="{name}?v=20261114-v12"></script>','<script>'+body+'</script>')
+    html=html.replace(f'<link rel="stylesheet" href="{name}?v=20261130-v13">','<style>'+(p/name).read_text(encoding='utf-8')+'</style>')
+for name,body in [('data.js',script),('app.js',(p/'app.js').read_text(encoding='utf-8')),('atlas.js',(p/'atlas.js').read_text(encoding='utf-8')),('reader.js',(p/'reader.js').read_text(encoding='utf-8')),('journey.js',(p/'journey.js').read_text(encoding='utf-8-sig')),('scripture.js',(p/'scripture.js').read_text(encoding='utf-8-sig'))]:
+    html=html.replace(f'<script src="{name}?v=20261130-v13"></script>','<script>'+body+'</script>')
 import re
 offline=re.sub(r'<video controls.*?</video>','<div class="notice">单文件版请阅读下方讲解文字；视频在网站或完整静态包中可播。</div>',html,flags=re.S)
 (out/'study-offline.html').write_text(offline,encoding='utf-8',newline='\n')
 for i,slug in enumerate(['apostles','nicene','athanasian']):
     item=reading[i]
-    clean='<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+item['title']+' · 干净阅读版</title><link rel="stylesheet" href="style.css?v=20261114-v12"><link rel="stylesheet" href="reader.css?v=20261114-v12"></head><body class="no-toc"><header><a class="brand" href="index.html#texts">← 返回学习图谱</a><button onclick="window.print()">打印</button></header><main><section><h1>'+item['title']+'</h1><div class="clean-text">'+html_utils.escape(item['text'])+'</div><p class="source">原文来源：<a href="'+item['url']+'">CCI '+item['title']+'</a> · 网页可读取正文核对日期 2026-10-22</p></section></main><script src="reader.js?v=20261114-v12"></script></body></html>'
+    clean='<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+item['title']+' · 干净阅读版</title><link rel="stylesheet" href="style.css?v=20261130-v13"><link rel="stylesheet" href="reader.css?v=20261130-v13"></head><body class="no-toc"><header><a class="brand" href="index.html#texts">← 返回学习图谱</a><button onclick="window.print()">打印</button></header><main><section><h1>'+item['title']+'</h1><div class="clean-text">'+html_utils.escape(item['text'])+'</div><p class="source">原文来源：<a href="'+item['url']+'">CCI '+item['title']+'</a> · 网页可读取正文核对日期 2026-10-22</p></section></main><script src="reader.js?v=20261130-v13"></script><script src="scripture.js?v=20261130-v13"></script></body></html>'
     (out/f'creed-{slug}.html').write_text(clean,encoding='utf-8',newline='\n')
-(out/'version.json').write_text(json.dumps({'topic':'Westminster and Continental Reformed','version':'v1.2.0','started':'2026-10-21','published':'2026-11-14','chapters':33,'shorter':107,'larger':196,'atlasPlaces':len(atlas['places']),'localMaps':4,'onlineBasemaps':5},indent=2),encoding='utf-8',newline='\n')
+(out/'version.json').write_text(json.dumps({'topic':'Westminster and Continental Reformed','version':'v1.3.0','started':'2026-10-21','published':'2026-11-30','chapters':33,'shorter':107,'larger':196,'atlasPlaces':len(atlas['places']),'localMaps':5,'onlineBasemaps':5,'scriptureVersion':'RCUV2010 / Bible.com 2625'},indent=2),encoding='utf-8',newline='\n')
 shutil.copytree(p/'vendor',out/'vendor',dirs_exist_ok=True)
 for asset in (out/'vendor').rglob('*'):
  if asset.suffix in {'.js','.css','.txt'}:

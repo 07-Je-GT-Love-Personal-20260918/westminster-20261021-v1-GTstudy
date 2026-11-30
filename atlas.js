@@ -71,6 +71,6 @@
  qs('#mapProvider').onchange=e=>choose(e.target.value);
  qs('#mapRetry').onclick=()=>choose(provider);
  qs('#mapLocate').onclick=()=>map?.setView([selected.lat,selected.lng],9,{animate:false});
- qs('#mapOverview').onclick=()=>{if(!map)return;const key=tabs.find(x=>x.getAttribute('aria-selected')==='true').dataset.atlasTab,points=data.places.filter(x=>x.region===key||key==='lowlands'&&['dort','valenciennes'].includes(x.id)||key==='world'&&['geneva','london','dort'].includes(x.id)).map(x=>[x.lat,x.lng]);map.fitBounds(L.latLngBounds(points),{padding:[26,26],animate:false})};
+ qs('#mapOverview').onclick=()=>{if(!map)return;const key=tabs.find(x=>x.getAttribute('aria-selected')==='true').dataset.atlasTab,points=data.places.filter(x=>x.region===key||key==='covenant'&&['jerusalem','antioch'].includes(x.id)||key==='lowlands'&&['dort','valenciennes'].includes(x.id)||key==='world'&&['geneva','london','dort'].includes(x.id)).map(x=>[x.lat,x.lng]);map.fitBounds(L.latLngBounds(points),{padding:[26,26],animate:false})};
  qs('#mapPause').onclick=()=>{generation++;clearTimeout(timeout);if(map){map.remove();map=null;tiles=null;markers=[]}qs('#realMap').hidden=true;qs('#mapTools').hidden=true;qs('#mapOffline').hidden=true;qs('#loadRealMap').textContent='⊕ 加载现代地图';status('网络底图已关闭，停止请求新瓦片。离线历史示意仍可使用。')};
 })();

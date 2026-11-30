@@ -4,7 +4,7 @@ P=pathlib.Path(__file__).parent
 def render_atlas():
     data=json.loads((P/'atlas-data.json').read_text(encoding='utf-8'))
     outlines=json.loads((P/'geo-outlines.json').read_text(encoding='utf-8'))
-    views=[('europe','改革宗欧洲','宫廷、大学、城市与教会',[-12,23,42,61]),('east','圣经与大公教会','先辨救赎事件，再辨认信会议',[9,42,28,45]),('lowlands','低地地区特写','法语受压教会、大学讲席与大会',[2,7,49.5,53]),('world','跨海与跨文化','文本、移民与本地牧养',[-132,43,19,66])]
+    views=[('europe','改革宗欧洲','宫廷、大学、城市与教会',[-12,23,42,61]),('east','圣经与大公教会','先辨救赎事件，再辨认信会议',[9,42,28,45]),('lowlands','低地地区特写','法语受压教会、大学讲席与大会',[2,7,49.5,53]),('covenant','应许与万民','流亡之地、圣城与外邦城市',[24,47,27,40]),('world','跨海与跨文化','文本、移民与本地牧养',[-132,43,19,66])]
     diagrams=[]
     for key,title,subtitle,bounds in views:
         west,east,south,north=bounds;cos=math.cos(math.radians((north+south)/2));scale=min(820/((east-west)*cos),420/(north-south))
@@ -16,7 +16,7 @@ def render_atlas():
                 if not any(west-8<=x<=east+8 and south-8<=y<=north+8 for x,y in ring):continue
                 rings.append('M'+'L'.join(f'{xy(x,y)[0]:.1f},{xy(x,y)[1]:.1f}' for x,y in ring)+'Z')
             if rings:paths.append('<path d="'+''.join(rings)+'"><title>'+html.escape(shape['name'])+'</title></path>')
-        relevant=[(i,x) for i,x in enumerate(data['places']) if x['region']==key or key=='lowlands' and x['id'] in ['valenciennes','dort'] or key=='world' and x['id'] in ['geneva','london','dort']]
+        relevant=[(i,x) for i,x in enumerate(data['places']) if x['region']==key or key=='lowlands' and x['id'] in ['valenciennes','dort'] or key=='covenant' and x['id'] in ['jerusalem','antioch'] or key=='world' and x['id'] in ['geneva','london','dort']]
         pins=[]
         for i,x in relevant:
             a,b=xy(x['lng'],x['lat']);dx,dy=(0,0)
@@ -29,6 +29,8 @@ def render_atlas():
         elif key=='lowlands':
             a,b=xy(4.49,52.16);c,d=xy(4.69,51.81)
             routes=f'<path class="atlas-route" d="M{a:.1f},{b:.1f} Q{a+85:.1f},{(b+d)/2:.1f} {c:.1f},{d:.1f}"/><text class="sea-label" x="45" y="450">大学争议 → 大会裁断（关系示意）</text>'
+        elif key=='covenant':
+            routes='<text class="sea-label" x="55" y="450">地名定位；连贯关系由圣经叙事说明</text>'
         elif key=='europe':
             routes='<text class="sea-label" x="80" y="370">不同处境，同受圣经检验</text>'
         else:routes='<text class="sea-label" x="65" y="410">事件先于认信，圣经高于信条</text>'
