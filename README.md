@@ -1,6 +1,6 @@
 # 圣约与荣耀 · 威斯敏斯特三大准则学习图谱
 
-**主题：Westminster and Continental Reformed · 2026-12-01 · v1.4.0 · GTstudy**
+**主题：Westminster and Continental Reformed · 2026-12-01 · v2.0.0 · GTstudy**
 
 创建于 2026-10-21，首版发布于 2026-10-22，历史地图与阅读优化版发布于 2026-10-23（Asia/Taipei）。仓库日期保留项目启动日；原有域名继续使用，页面与版本标记显示最新版本。
 
@@ -11,12 +11,23 @@
 | 平台 | 地址 |
 |---|---|
 | GitHub Pages | https://07-je-gt-love-personal-20260918.github.io/westminster-20261021-v1-GTstudy/ |
-| Surge | https://westminster-20261201-v1-4-gtstudy.surge.sh |
-| Vercel | https://westminster-20261201-v1-4-gtstudy.vercel.app |
+| Surge | https://westminster-20261201-v2-0-gtstudy.surge.sh |
+| Vercel | https://westminster-20261201-v2-0-gtstudy.vercel.app |
 
 v1.1版本命名入口：Surge `https://westminster-20261023-v1-1-gtstudy.surge.sh`。现有地址继续兼容，恢复源码以Git标签为准。
 
 源代码：https://github.com/07-Je-GT-Love-Personal-20260918/westminster-20261021-v1-GTstudy
+
+## v2.0.0 · 2026-12-01 · 阅读结构与视觉重构
+
+本版从GTstudy v1.4继续开发。默认进入学习总览，按理解救恩、进入处境、研读准则、阅读复习组织15个主题。一次专注一个主题，保留全文阅读、深层链接、搜索、细目目录与打印。
+
+- 首页改为核心问题、学习路线和查阅入口；每节有问题、目标及前后主题导航。
+- 原有七张记忆图放进可展开工具区，正文先行。33／107／196项默认收起，可展开当前正文。
+- 统一蓝白灰配色、细线入口图标、标题字号与卡片层级；减少自动彩色关键词与装饰运动。
+- 不引入UI框架或远程字体。隐藏非当前主题，保留按需地图、离屏暂停、减少动态工作；不声称固定帧率。
+- 正文数据、信经快照和笔记存储键保持不变；旧版首页可标记段落在资料区保留定位。
+- 恢复本版：`v2.0.0-20261201`；恢复重构前：`v1.4.0-20261201`。完整离线包随Release发布。
 
 ## v1.4.0 · 2026-12-01 · GTstudy原版增量优化
 
@@ -104,3 +115,5 @@ python build.py
 当前恢复标签：`v1.3.0-20261130`；前一版 `v1.2.0-20261114` 与更早版本继续保留。
 
 本版发布与完整离线包：[v1.4.0-20261201](https://github.com/07-Je-GT-Love-Personal-20260918/westminster-20261021-v1-GTstudy/releases/tag/v1.4.0-20261201)。三个站点共66项发布文件核验通过，浏览器已确认新Vercel域名公开访问。
+
+新版发布：[v2.0.0-20261201](https://github.com/07-Je-GT-Love-Personal-20260918/westminster-20261021-v1-GTstudy/releases/tag/v2.0.0-20261201)。
