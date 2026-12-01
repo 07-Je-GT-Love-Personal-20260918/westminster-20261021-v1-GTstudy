@@ -1,22 +1,33 @@
 # 圣约与荣耀 · 威斯敏斯特三大准则学习图谱
 
-**主题：Westminster and Continental Reformed · 2026-11-30 · v1.3.0 · GTstudy**
+**主题：Westminster and Continental Reformed · 2026-12-01 · v1.4.0 · GTstudy**
 
 创建于 2026-10-21，首版发布于 2026-10-22，历史地图与阅读优化版发布于 2026-10-23（Asia/Taipei）。仓库日期保留项目启动日；原有域名继续使用，页面与版本标记显示最新版本。
 
-当前版于 2026-11-30 更新；v1.2 的版本日期为 2026-11-14，于 2026-11-16 发布。
+当前版于 2026-12-01 更新；v1.2 的版本日期为 2026-11-14，于 2026-11-16 发布。
 
 ## 三个公开阅读地址
 
 | 平台 | 地址 |
 |---|---|
 | GitHub Pages | https://07-je-gt-love-personal-20260918.github.io/westminster-20261021-v1-GTstudy/ |
-| Surge | https://westminster-20261130-v1-3-gtstudy.surge.sh |
-| Vercel | https://westminster-20261130-v1-3-gtstudy.vercel.app |
+| Surge | https://westminster-20261201-v1-4-gtstudy.surge.sh |
+| Vercel | https://westminster-20261201-v1-4-gtstudy.vercel.app |
 
 v1.1版本命名入口：Surge `https://westminster-20261023-v1-1-gtstudy.surge.sh`。现有地址继续兼容，恢复源码以Git标签为准。
 
 源代码：https://github.com/07-Je-GT-Love-Personal-20260918/westminster-20261021-v1-GTstudy
+
+## v1.4.0 · 2026-12-01 · GTstudy原版增量优化
+
+本版以本仓库 `dc46236`（v1.3发布后核验记录）为基础，保留原有圣约与荣耀页面、全部内容数据、15城与5种本地地理图层、5种在线底图、经文阅读卡和六类笔记。没有迁入GROKstudy的页面、正文、数据或架构。
+
+- 七张记忆图分别连接全经、圣约、历史、三准则对比及33／107／196项原有释义；支持图标、路线、分组、问答、清单五种显示，筛选、核心预览与定位。
+- 目录按一级、二级、三级或全部展开；20项一组，默认展开到分组，记住本机选择。
+- 右下角改为半透明单列细线图标；保留返回、前进、顶部、底部、主页、笔记。
+- 新增历史文化三层读法；原文入口与阅读说明归入页面底部。视频离屏或后台暂停；没有新增动画计时器。
+- 原始信条快照、33章、107问、196问和笔记存储键保持不变。独立信经页与离线版一并更新。
+- v1.3恢复标签：`v1.3.0-20261130`；本版恢复标签：`v1.4.0-20261201`。验收见 `VERIFICATION.md`。
 
 ## 内容与功能
 
