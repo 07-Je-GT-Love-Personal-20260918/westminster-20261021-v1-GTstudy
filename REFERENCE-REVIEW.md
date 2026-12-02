@@ -1,5 +1,7 @@
 # 参考站研究与取舍 · 2026-12-02
 
+参考入口：[CCstudy圣经全景](https://07-je-cc-love-personal-20260918.github.io/bible-reformed-overview-CCstudy/index.html) · [GROKstudy整本圣经](https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/index.html)。盘点日期：2026-12-02。此记录说明参考方法，不构成对其中全部转载内容与历史结论的逐字背书。
+
 ## 阅读范围与证据
 
 指定CCstudy站：10个HTML页面（含主页、9个专题／经典页），以及生成66卷卡片的旧约、新约、补充背景与关联数据脚本。指定GROKstudy站：递归盘点101个HTML页面，含25个主要专题与76篇附录阅读页，无抓取失败。页面正文、标题层级、表格、目录、站内关系和样式均已提取；浏览器实际审阅两站首页、CC创世记展开卡、全景入口与GROK圣约页。

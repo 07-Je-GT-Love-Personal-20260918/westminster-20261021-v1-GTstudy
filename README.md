@@ -132,3 +132,5 @@ python build.py
 新版发布：[v2.0.0-20261201](https://github.com/07-Je-GT-Love-Personal-20260918/westminster-20261021-v1-GTstudy/releases/tag/v2.0.0-20261201)。
 
 v2.0公开核验：[72项全部通过](https://github.com/07-Je-GT-Love-Personal-20260918/westminster-20261021-v1-GTstudy/actions/runs/46679758554)。本轮100组主题、展开和独立阅读页视口检查见VERIFICATION.md。
+
+本版恢复标签与完整离线包：[v2.1.0-20261202](https://github.com/07-Je-GT-Love-Personal-20260918/westminster-20261021-v1-GTstudy/releases/tag/v2.1.0-20261202)。[三站78项公开文件核验通过](https://github.com/07-Je-GT-Love-Personal-20260918/westminster-20261021-v1-GTstudy/actions/runs/46918168188)。
