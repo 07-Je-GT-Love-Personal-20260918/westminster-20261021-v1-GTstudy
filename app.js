@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const sections=[['overview','起点 · 圣约与荣耀'],['method','00 阅读方法'],['bible','01 整本圣经故事'],['covenant','02 圣约神学'],['covenant-lab','02B 圣约故事与认信骨架'],['history','03 历史·地图·文化'],['creed-lab','03B 三份信经深度比较'],['compare','04 三份准则深度比较'],['deepdives','04B 七个关键问题'],['wcf','05 信仰告白 · 33 章'],['sc','06 小要理 · 107 问'],['lc','07 大要理 · 196 问'],['texts','08 六份信经信条阅读'],['memory','09 记忆与复习'],['sources','10 资料与版本']];
+const sections=[['overview','起点 · 圣约与荣耀'],['method','00 阅读方法'],['bible','01 整本圣经故事'],['covenant','02 圣约神学'],['connections','全经 × 准则联读'],['covenant-lab','02B 圣约故事与认信骨架'],['history','03 历史·地图·文化'],['creed-lab','03B 三份信经深度比较'],['compare','04 三份准则深度比较'],['deepdives','04B 七个关键问题'],['wcf','05 信仰告白 · 33 章'],['sc','06 小要理 · 107 问'],['lc','07 大要理 · 196 问'],['texts','08 六份信经信条阅读'],['memory','09 记忆与复习'],['sources','10 资料与版本']];
 $('#nav').innerHTML=sections.map(([id,t])=>`<a href="#${id}">${t}</a>`).join('');
 if(innerWidth<701){document.body.classList.add('no-toc');$('#tocToggle').setAttribute('aria-expanded','false')}
 $('#tocToggle').onclick=()=>{document.body.classList.toggle('no-toc');$('#tocToggle').setAttribute('aria-expanded',!document.body.classList.contains('no-toc'))};

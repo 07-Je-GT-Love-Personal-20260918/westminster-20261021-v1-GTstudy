@@ -1,22 +1,35 @@
 # 圣约与荣耀 · 威斯敏斯特三大准则学习图谱
 
-**主题：Westminster and Continental Reformed · 2026-12-01 · v2.0.0 · GTstudy**
+**主题：Westminster and Continental Reformed · 2026-12-02 · v2.1.0 · GTstudy**
 
 创建于 2026-10-21，首版发布于 2026-10-22，历史地图与阅读优化版发布于 2026-10-23（Asia/Taipei）。仓库日期保留项目启动日；原有域名继续使用，页面与版本标记显示最新版本。
 
-当前版于 2026-12-01 更新；v1.2 的版本日期为 2026-11-14，于 2026-11-16 发布。
+当前版于 2026-12-02 更新；v1.2 的版本日期为 2026-11-14，于 2026-11-16 发布。
 
 ## 三个公开阅读地址
 
 | 平台 | 地址 |
 |---|---|
 | GitHub Pages | https://07-je-gt-love-personal-20260918.github.io/westminster-20261021-v1-GTstudy/ |
-| Surge | https://westminster-20261201-v2-0-gtstudy.surge.sh |
-| Vercel | https://westminster-20261201-v2-0-gtstudy.vercel.app |
+| Surge | https://westminster-20261202-v2-1-gtstudy.surge.sh |
+| Vercel | https://westminster-20261202-v2-1-gtstudy.vercel.app |
 
 v1.1版本命名入口：Surge `https://westminster-20261023-v1-1-gtstudy.surge.sh`。现有地址继续兼容，恢复源码以Git标签为准。
 
 源代码：https://github.com/07-Je-GT-Love-Personal-20260918/westminster-20261021-v1-GTstudy
+
+## v2.1.0 · 2026-12-02 · 全经与准则联读
+
+主题：**威斯敏斯特-20261202-v2.1.0-GTstudy**。
+
+先盘点指定CCstudy站10个HTML页面与66卷动态卡片脚本、指定GROKstudy站101个站内HTML页面；重点研读全景、圣约、历史文化、比较和记忆结构。研究范围、取舍与逐页目录见 [REFERENCE-REVIEW.md](REFERENCE-REVIEW.md)。技术全文读取不等于逐字完成111页的学术核验，也不把参考站的转载声明与每项历史推断当作已独立证实。
+
+- 八条原创联读：启示、创造与堕落、圣约与中保、联合与称义、更新与伦理、敬拜与教会、祷告与保守、复活与新创造。每条连接经文、故事位置、地理文化、辨析、应用与三准则／欧陆对读。
+- 告白33章按七段论证形成可点击查阅图，保持原始章号与全文不变。
+- 全站导航与本节细目分开；本节目录可独立筛选，支持跨主题定位。
+- 新增重点显示开关和30秒复述遮盖自测；新经文沿用指定版本阅读卡，个人笔记保持原存储格式。
+- 原有33／107／196项、三份信经快照、17处地点、五张本地地图与在线底图保留；没有复制参考站源码或将转载书籍全文迁入本站。
+- 104组多屏主题、展开及独立阅读页检查通过，见VERIFICATION.md。原v2.0恢复标签保留；本版恢复：`v2.1.0-20261202`。
 
 ## v2.0.0 · 2026-12-01 · 阅读结构与视觉重构
 

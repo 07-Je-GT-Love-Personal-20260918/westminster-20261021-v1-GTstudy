@@ -22,6 +22,7 @@ jobs:
       - run: node --check app.js
       - run: node --check enhance.js
       - run: node --check studio.js
+      - run: node --check study-lens.js
       - run: node --check atlas.js
       - run: node --check reader.js
       - run: node --check journey.js

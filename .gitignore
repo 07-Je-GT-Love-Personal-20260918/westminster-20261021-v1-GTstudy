@@ -24,3 +24,5 @@ upgrade_v11.py
 
 .vercel
 .env*.local
+
+build_connections_data.py
