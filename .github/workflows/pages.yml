@@ -19,6 +19,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: python build.py
+      - run: node --check codex.js
       - run: node --check app.js
       - run: node --check enhance.js
       - run: node --check studio.js

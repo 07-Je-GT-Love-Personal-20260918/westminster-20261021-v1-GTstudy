@@ -15,7 +15,7 @@
  window.addEventListener('scroll',queueProgress,{passive:true});window.addEventListener('resize',measure,{passive:true});
  if('ResizeObserver'in window)new ResizeObserver(measure).observe(main);
  measure();
- dock.onclick=e=>{const b=e.target.closest('button');if(!b)return;switch(b.dataset.act){case 'back':history.back();break;case 'forward':history.forward();break;case 'top':window.scrollTo({top:0,behavior:scrollY<1800&&!reduced.matches?'smooth':'instant'});break;case 'bottom':{const end=document.querySelector('footer')||main.lastElementChild;end.scrollIntoView({block:'end',behavior:'instant'});requestAnimationFrame(()=>end.scrollIntoView({block:'end',behavior:'instant'}));break;}case 'home':if($('#overview')){history.pushState(null,'','#overview');jump($('#overview'))}else location.href='index.html';break;case 'notes':openNotes();break;default:if(b.classList.contains('dock-fold')){const keys=dock.querySelector('.dock-keys');keys.hidden=!keys.hidden;b.textContent=keys.hidden?'⌃':'⌄';b.setAttribute('aria-expanded',String(!keys.hidden));b.setAttribute('aria-label',keys.hidden?'展开快捷导航':'收起快捷导航')}}};
+ dock.onclick=e=>{const b=e.target.closest('button');if(!b)return;switch(b.dataset.act){case 'back':history.back();break;case 'forward':history.forward();break;case 'top':window.scrollTo({top:0,behavior:scrollY<1800&&!reduced.matches?'smooth':'instant'});break;case 'bottom':{const end=document.querySelector('footer')||main.lastElementChild;end.scrollIntoView({block:'end',behavior:'instant'});requestAnimationFrame(()=>end.scrollIntoView({block:'end',behavior:'instant'}));break;}case 'home':if($('#wcf')){history.pushState(null,'','#wcf');jump($('#wcf'))}else location.href='index.html';break;case 'notes':openNotes();break;default:if(b.classList.contains('dock-fold')){const keys=dock.querySelector('.dock-keys');keys.hidden=!keys.hidden;b.textContent=keys.hidden?'⌃':'⌄';b.setAttribute('aria-expanded',String(!keys.hidden));b.setAttribute('aria-label',keys.hidden?'展开快捷导航':'收起快捷导航')}}};
  const orbit=$('.orb');if(orbit&&'IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>entries.forEach(x=>orbit.style.animationPlayState=x.isIntersecting?'running':'paused'));observer.observe(orbit)}
  if('ResizeObserver'in window&&$('header'))new ResizeObserver(entries=>{const h=entries[0].target.getBoundingClientRect().height;document.documentElement.style.setProperty('--header-h',h+'px')}).observe($('header'));
  // Emphasize only original commentary. The six confessional reading texts remain untouched.
@@ -52,4 +52,5 @@
  document.addEventListener('keydown',e=>{if(e.key==='Escape'){toolbar.hidden=true;panel.hidden=true}});
  schedule(decorate);
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&typeof stopStory==='function')stopStory()});
+window.addEventListener('gt-register-blocks',()=>{registerBlocks();restoreHighlights()});
 })();
